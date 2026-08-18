@@ -1,0 +1,283 @@
+<html>
+    <head>
+        <title>Aside</title>
+    </head>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: monospace;
+        }
+
+        :root{
+            --bg:#f4f7fc;
+            --sidebar:#111827;
+            --card:#ffffff;
+            --primary:#4f46e5;
+            --primary-light: #eef2ff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --shadow: 0 10px 25px rgba(0,0,0,0.08);
+            --radius: 18px;
+        }
+
+        body{
+            background: var(--bg);
+            color: var(--text);
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar{
+            width: 260px;
+            background: var(--sidebar);
+            color: white;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .logo{
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .menu{
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .menu a{
+            text-decoration: none;
+            color: #d1d5db;
+            padding: 14px 16px;
+            border-radius: 12px;
+            transition: 3s;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .menu a:hover
+        .menu a.active{
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+        }
+        .bottom-box{
+            background: rgb(255, 255, 255, 0.06);
+            padding: 20px;
+            border-radius: 16px;
+        }
+
+        .bottom-box h4{
+            margin-bottom: 10px;
+        }
+
+        .bottom-box p{
+            font-size: 14px;
+            color: #d1d5db;
+            line-height: 1.5;
+        }
+        .main{
+            flex: 1;
+            padding: 30px;
+            overflow: auto;
+        }
+
+        .topbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .search{
+            background: white;
+            width: 340px;
+            padding: 14px 18px;
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            border: none;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .profile{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .avatar{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+        }
+
+        .profile-info h4{
+            font-size: 15px;
+        }
+
+        .profile-info p{
+            color:var(--muted);
+            font-size: 13px;
+        }
+
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+            gap: 22px;
+            margin-bottom: 30px;
+        }
+        .card{
+            background: var(--card);
+            padding: 25px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: 3s;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+        }
+        .card-top{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .icon{
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: white;
+        }
+
+        .blue{background: #4f46e5;}
+        .green{background: #10b981;}
+        .orange{background: #f59e0b;}
+        .red{background: #ef4444;}
+
+        .card h2{
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+        .card p{
+            color: var(--muted);
+            font-size: 14px;
+        }
+    </style>
+    <body>
+        <!--SIDEBAR-->
+
+        <aside class="sidebar">
+            
+            <div>
+                <div class="logo">NERDION</div>
+                <nav class="menu">
+                    <a href="#" class="active">Dashboard</a>
+                    <a href="#">Analystics</a>
+                    <a href="#">Sales</a>
+                    <a href="#">Messages</a>
+                    <a href="#">projects</a>
+                    <a href="#">Settings</a>
+                </nav>
+            </div>
+
+            <div class="bottom-box">
+                <h4>Upgrade Pro</h4>
+                <p>
+                    Unlock Advanced Analystics, Premium Charts, and Team Collaboration Features.
+                </p>
+            </div>
+        </aside>
+        <!-- MAIN -->
+
+  <main class="main">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+      <input
+        type="text"
+        class="search"
+        placeholder="Search anything..."
+      />
+
+      <div class="profile">
+        <div class="profile-info">
+          <h4>Samuel Williams</h4>
+          <p>Administrator</p>
+        </div>
+
+        <div class="avatar"></div>
+      </div>
+
+    </div>
+
+    <section class="cards">
+        <div class="card">
+            <div class="card-top">
+            <div>
+                <p>Total Revenue</p>
+                <h2>$48.2k</h2>
+            </div>    
+            <div class="icon blue">💰</div>
+            </div>
+            <p>+12.5% from Last Month</p>
+        </div>
+
+
+                <div class="card">
+            <div class="card-top">
+            <div>
+                <p>New Customers</p>
+                <h2>2,450</h2>
+            </div>    
+            <div class="icon green">👥</div>
+            </div>
+            <p>+18% from Last Week</p>
+        </div>
+
+
+                <div class="card">
+            <div class="card-top">
+            <div>
+                <p>Pending Orders</p>
+                <h2>182</h2>
+            </div>    
+            <div class="icon orange">💼</div>
+            </div>
+            <p>5 Orders Need Attention</p>
+        </div>
+
+
+
+
+
+                <div class="card">
+            <div class="card-top">
+            <div>
+                <p>Support Tickets</p>
+                <h2>32</h2>
+            </div>    
+            <div class="icon red">🎧</div>
+            </div>
+            <p>8 Unresolved Tickets</p>
+        </div>
+    </section>
+   
+
+  </main>
+    </body>
+</html>
